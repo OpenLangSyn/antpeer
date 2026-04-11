@@ -3,6 +3,8 @@
 C++17 peer library for [Antheos](https://github.com/OpenLangSyn/antheos) bus communication.
 
 Transport abstraction, service endpoints, service consumers, and Ed25519 authentication.
+
+**Author:** Are Bjørby <are.bjorby@langsyn.org>
 Built on [libantheos](https://github.com/OpenLangSyn/antheos),
 [libmembus](https://github.com/OpenLangSyn/membus), and
 [libsockbus](https://github.com/OpenLangSyn/sockbus).
@@ -47,7 +49,6 @@ cli.set_auth_key("/path/to/private.key");       // Ed25519 auth
 ## Features
 
 - **Transport abstraction**: Shared memory (membus) and TCP (sockbus) via `Bus` base class.
-- **Server**: Request/session/notify handlers, threaded dispatch, session expiry.
 - **Client**: Discover/call/fire operations, auto-reconnect with session recovery.
 - **Ed25519 auth**: Direct and multi-hop relay authentication (Z-verb, Level 2).
 - **FrameExtractor**: Protocol-correct Antheos frame extraction from byte streams.
